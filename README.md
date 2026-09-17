@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Hurriya Zareen
 
-<!--
-**hurriyazareen/hurriyazareen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer | AI & Full-Stack Enthusiast
 
-Here are some ideas to get you started:
+I’m a developer passionate about building practical, scalable, and user-focused applications. I enjoy working at the intersection of software development and artificial intelligence, with a focus on solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured Projects
+
+PhishGuard AI — An AI-based application focused on identifying and addressing phishing threats.
+https://phishguard-ai-nkte.onrender.com
+
+TalentTrade — A skill-exchange platform that enables users to connect, share knowledge, and learn from one another.
+https://talentrade-skill-exchange-platform.onrender.com
+
+What I’m Interested In
+
+Artificial Intelligence · Full-Stack Development · Software Engineering · Problem Solving
+
+I’m continuously learning, building, and exploring new technologies to improve my skills and create meaningful software.
+
+Thanks for visiting my profile.
