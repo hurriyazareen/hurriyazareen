@@ -199,10 +199,6 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 <!-- =============== GITHUB STATS =============== -->
 
-## 📊 GitHub Analytics
-
-
----
 
 ## 📊 GitHub Analytics
 
@@ -242,24 +238,6 @@ A Natural Language Processing application that analyzes patent data to discover 
     src="https://ghchart.rshah.org/DC2626/hurriyazareen"
     alt="GitHub contribution activity"/>
 </p>
-
----
-
-<!-- =============== CONTRIBUTION SNAKE =============== -->
-
-## 🐍 Contribution Snake
-
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img width="95%"
-    src="https://raw.githubusercontent.com/hurriyazareen/hurriyazareen/output/github-contribution-grid-snake.svg"
-    alt="GitHub contribution snake animation"/>
-</p>
-
 
 ---
 
