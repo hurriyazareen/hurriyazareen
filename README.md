@@ -1,11 +1,12 @@
 
 <!-- HURRIYA ZAREEN | DEEP RED GITHUB PROFILE -->
 
-<!-- HEADER -->
+<!-- =============== HEADER =============== -->
+
 <p align="center">
   <img width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:120508,45:7F1D1D,100:DC2626&height=210&section=header&text=HURRIYA%20ZAREEN&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20ANALYTICS&descAlignY=60&descSize=15"
-  alt="Deep red profile banner"/>
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:120508,45:7F1D1D,100:DC2626&height=210&section=header&text=HURRIYA%20ZAREEN&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20ANALYTICS&descAlignY=60&descSize=15"
+    alt="Deep red profile banner"/>
 </p>
 
 <h1 align="center">Hi, I'm Hurriya Zareen 👋</h1>
@@ -14,21 +15,21 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F87171&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Turning+Data+Into+Insights;Learning+Machine+Learning;Building+Meaningful+Projects"
-  alt="Typing animation"/>
+    alt="Typing animation"/>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hurriyazareen&label=PROFILE+VIEWS&color=991B1B&style=for-the-badge"
-  alt="Profile views"/>
+    alt="Profile views"/>
   <a href="https://github.com/hurriyazareen?tab=followers">
     <img src="https://img.shields.io/github/followers/hurriyazareen?label=FOLLOWERS&style=for-the-badge&color=DC2626&labelColor=190609"
-    alt="GitHub followers"/>
+      alt="GitHub followers"/>
   </a>
 </p>
 
 ---
 
-<!-- ABOUT ME -->
+<!-- =============== ABOUT ME =============== -->
 
 ## 🧠 About Me
 
@@ -38,7 +39,7 @@
 
 I'm Hurriya Zareen, a Computer Science Engineering student graduating in 2028, passionate about Artificial Intelligence, Data Analytics, and software engineering.
 
-I enjoy exploring how intelligent systems and data-driven insights can help solve real-world problems.
+I enjoy exploring intelligent systems and data-driven insights to solve real-world problems.
 
 - 🎓 CSE '28 student
 - 🤖 Interested in Artificial Intelligence and Machine Learning
@@ -51,10 +52,9 @@ I enjoy exploring how intelligent systems and data-driven insights can help solv
 - 🧩 Interested in problem-solving and analytical thinking
 - 🚀 Continuously learning through practical projects
 
-**Current focus:** Artificial Intelligence, Data Analytics, Machine Learning, and software engineering.
+**Current focus:** AI, Data Analytics, Machine Learning, and software engineering.
 
 </td>
-
 <td width="32%" align="center" valign="middle">
 
   <img src="https://github.com/hurriyazareen.png"
@@ -71,7 +71,7 @@ I enjoy exploring how intelligent systems and data-driven insights can help solv
 
 ---
 
-<!-- PROGRAMMING LANGUAGES AND TOOLS -->
+<!-- =============== SKILLS =============== -->
 
 ## 💻 Programming Languages & Tools
 
@@ -102,7 +102,7 @@ I enjoy exploring how intelligent systems and data-driven insights can help solv
 
 ---
 
-<!-- FEATURED PROJECTS -->
+<!-- =============== PROJECTS =============== -->
 
 ## ❤️ Featured Projects
 
@@ -123,7 +123,6 @@ An AI-based application focused on identifying and addressing phishing threats.
 </p>
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3 align="center">02. 🤝 TalentTrade</h3>
@@ -157,7 +156,6 @@ A personalized AI voice assistant designed to simplify everyday activities throu
 </p>
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3 align="center">04. 🧠 ENGRAM – AI Memory Assistant</h3>
@@ -188,7 +186,6 @@ A Natural Language Processing application that analyzes patent data to discover 
   <a href="https://hurriyazareenpatent-lens.streamlit.app/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-991B1B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Patent Lens live demo"/>
   </a>
-
   <a href="https://github.com/hurriyazareen/patent-lens">
     <img src="https://img.shields.io/badge/SOURCE_CODE-450A0A?style=for-the-badge&logo=github&logoColor=white" alt="Patent Lens source code"/>
   </a>
@@ -200,13 +197,13 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 ---
 
-<!-- GITHUB ANALYTICS -->
+<!-- =============== GITHUB STATS =============== -->
 
 ## 📊 GitHub Analytics
 
 <p align="center">
   <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=hurriyazareen&show_icons=true&hide_border=true&bg_color=190609&title_color=F87171&icon_color=DC2626&text_color=FECACA&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=hurriyazareen&show_icons=true&hide_border=true&bg_color=190609&title_color=F87171&icon_color=DC2626&text_color=FECACA"
     alt="GitHub statistics"/>
 
   <img width="49%"
@@ -215,8 +212,6 @@ A Natural Language Processing application that analyzes patent data to discover 
 </p>
 
 ---
-
-<!-- CONTRIBUTION STREAK -->
 
 ## 🔥 Contribution Streak
 
@@ -228,8 +223,6 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 ---
 
-<!-- CONTRIBUTION ACTIVITY -->
-
 ## 📈 Contribution Activity
 
 <p align="center">
@@ -240,7 +233,7 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
+<!-- =============== CONTRIBUTION SNAKE =============== -->
 
 ## 🐍 Contribution Snake
 
@@ -260,7 +253,7 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 ---
 
-<!-- SOCIAL LINKS -->
+<!-- =============== CONTACT =============== -->
 
 ## 🤝 Let's Connect
 
@@ -269,8 +262,7 @@ A Natural Language Processing application that analyzes patent data to discover 
 </p>
 
 <p align="center">
-
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/hurriya-zareen/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-991B1B?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"/>
   </a>
@@ -280,16 +272,13 @@ A Natural Language Processing application that analyzes patent data to discover 
       alt="GitHub"/>
   </a>
 
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:hurriyazareen22@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-DC2626?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Email"/>
   </a>
-
 </p>
 
 ---
-
-<!-- CLOSING -->
 
 <p align="center">
   <i>Keep learning. Keep analyzing. Keep building.</i>
