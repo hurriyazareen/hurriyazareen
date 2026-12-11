@@ -201,17 +201,29 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 ## 📊 GitHub Analytics
 
+
+---
+
+## 📊 GitHub Analytics
+
 <p align="center">
   <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=hurriyazareen&show_icons=true&hide_border=true&bg_color=190609&title_color=F87171&icon_color=DC2626&text_color=FECACA"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hurriyazareen&theme=github_dark"
     alt="GitHub statistics"/>
 
   <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=hurriyazareen&layout=compact&hide_border=true&bg_color=190609&title_color=F87171&text_color=FECACA"
-    alt="Most used programming languages"/>
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hurriyazareen&theme=github_dark"
+    alt="Programming languages by repository"/>
+</p>
+
+<p align="center">
+  <img width="95%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hurriyazareen&theme=github_dark"
+    alt="GitHub contribution summary"/>
 </p>
 
 ---
+
 
 ## 🔥 Contribution Streak
 
@@ -237,19 +249,17 @@ A Natural Language Processing application that analyzes patent data to discover 
 
 ## 🐍 Contribution Snake
 
+
+---
+
+## 🐍 Contribution Snake
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/hurriyazareen/hurriyazareen/output/github-contribution-grid-snake-dark.svg"/>
-
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/hurriyazareen/hurriyazareen/output/github-contribution-grid-snake.svg"/>
-
-    <img width="95%"
-      src="https://raw.githubusercontent.com/hurriyazareen/hurriyazareen/output/github-contribution-grid-snake.svg"
-      alt="GitHub contribution snake animation"/>
-  </picture>
+  <img width="95%"
+    src="https://raw.githubusercontent.com/hurriyazareen/hurriyazareen/output/github-contribution-grid-snake.svg"
+    alt="GitHub contribution snake animation"/>
 </p>
+
 
 ---
 
